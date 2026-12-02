@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CampusKart</title>
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body class="bg-violet-50 text-slate-900">
+  <nav class="flex items-center justify-between bg-slate-950 px-6 py-4 text-white">
+    <h1 class="text-xl font-bold">Campus<span class="text-violet-400">Kart</span></h1>
+    <div class="flex gap-5 text-sm">
+      <a href="#products" class="hover:text-violet-300">Shop</a>
+      <a href="#cart" class="hover:text-violet-300">Cart (0)</a>
+    </div>
+  </nav>
+  <section class="flex flex-col items-center justify-between gap-8 bg-gradient-to-r from-violet-700 to-indigo-600 px-6 py-10 text-center text-white md:flex-row md:px-10 md:py-12 md:text-left">
+    <div>
+      <h2 class="text-3xl font-bold md:text-4xl">College Sale</h2>
+      <p class="mt-2 text-sm text-violet-100">Up to 50% off on bags, books and more</p>
+      <a href="#products" class="mt-6 inline-block rounded bg-amber-300 px-4 py-2 text-sm font-semibold text-slate-950 hover:bg-amber-200">Shop Now</a>
+    </div>
+    <img class="h-40 w-40 rounded-xl object-cover shadow-lg md:h-48 md:w-48" src="https://placehold.co/400x400/fde68a/312e81?text=50%25+OFF" alt="College sale: 50 percent off">
+  </section>
+  <section class="grid grid-cols-3 gap-3 px-4 py-6 text-center md:gap-4 md:px-6 md:py-8">
+    <div class="rounded-lg bg-white p-3 shadow-sm md:p-4"><p class="text-xl font-bold text-violet-700 md:text-2xl">Free</p><p class="text-xs text-slate-500 md:text-sm">Delivery</p></div>
+    <div class="rounded-lg bg-white p-3 shadow-sm md:p-4"><p class="text-xl font-bold text-violet-700 md:text-2xl">7-Day</p><p class="text-xs text-slate-500 md:text-sm">Returns</p></div>
+    <div class="rounded-lg bg-white p-3 shadow-sm md:p-4"><p class="text-xl font-bold text-violet-700 md:text-2xl">COD</p><p class="text-xs text-slate-500 md:text-sm">Available</p></div>
+  </section>
+  <section id="products" class="grid grid-cols-1 gap-4 px-4 pb-8 sm:grid-cols-2 lg:grid-cols-4 md:px-6">
+    <div class="rounded-lg bg-white p-3 shadow-sm transition hover:-translate-y-1 hover:shadow-md"><img class="h-36 w-full rounded-md object-cover" src="https://placehold.co/400x300/e9d5ff/5b21b6?text=Backpack" alt="Backpack"><h3 class="mt-2 font-semibold">Backpack</h3><p class="text-sm">Rs. 799 <span class="ml-2 text-slate-400 line-through">1299</span></p><button class="mt-3 w-full rounded bg-violet-700 py-2 text-sm font-medium text-white hover:bg-violet-600">Add to Cart</button></div>
+    <div class="rounded-lg bg-white p-3 shadow-sm transition hover:-translate-y-1 hover:shadow-md"><img class="h-36 w-full rounded-md object-cover" src="https://placehold.co/400x300/e9d5ff/5b21b6?text=Notebook+Set" alt="Notebook set"><h3 class="mt-2 font-semibold">Notebook Set</h3><p class="text-sm">Rs. 199 <span class="ml-2 text-slate-400 line-through">299</span></p><button class="mt-3 w-full rounded bg-violet-700 py-2 text-sm font-medium text-white hover:bg-violet-600">Add to Cart</button></div>
+    <div class="rounded-lg bg-white p-3 shadow-sm transition hover:-translate-y-1 hover:shadow-md"><img class="h-36 w-full rounded-md object-cover" src="https://placehold.co/400x300/e9d5ff/5b21b6?text=Water+Bottle" alt="Water bottle"><h3 class="mt-2 font-semibold">Water Bottle</h3><p class="text-sm">Rs. 349 <span class="ml-2 text-slate-400 line-through">499</span></p><button class="mt-3 w-full rounded bg-violet-700 py-2 text-sm font-medium text-white hover:bg-violet-600">Add to Cart</button></div>
+    <div class="rounded-lg bg-white p-3 shadow-sm transition hover:-translate-y-1 hover:shadow-md"><img class="h-36 w-full rounded-md object-cover" src="https://placehold.co/400x300/e9d5ff/5b21b6?text=Earphones" alt="Earphones"><h3 class="mt-2 font-semibold">Earphones</h3><p class="text-sm">Rs. 599 <span class="ml-2 text-slate-400 line-through">999</span></p><button class="mt-3 w-full rounded bg-violet-700 py-2 text-sm font-medium text-white hover:bg-violet-600">Add to Cart</button></div>
+    <div class="rounded-lg bg-white p-3 shadow-sm transition hover:-translate-y-1 hover:shadow-md"><img class="h-36 w-full rounded-md object-cover" src="https://placehold.co/400x300/e9d5ff/5b21b6?text=Lunch+Box" alt="Lunch box"><h3 class="mt-2 font-semibold">Lunch Box</h3><p class="text-sm">Rs. 449 <span class="ml-2 text-slate-400 line-through">699</span></p><button class="mt-3 w-full rounded bg-violet-700 py-2 text-sm font-medium text-white hover:bg-violet-600">Add to Cart</button></div>
+    <div class="rounded-lg bg-white p-3 shadow-sm transition hover:-translate-y-1 hover:shadow-md"><img class="h-36 w-full rounded-md object-cover" src="https://placehold.co/400x300/e9d5ff/5b21b6?text=Desk+Lamp" alt="Desk lamp"><h3 class="mt-2 font-semibold">Desk Lamp</h3><p class="text-sm">Rs. 699 <span class="ml-2 text-slate-400 line-through">999</span></p><button class="mt-3 w-full rounded bg-violet-700 py-2 text-sm font-medium text-white hover:bg-violet-600">Add to Cart</button></div>
+    <div class="rounded-lg bg-white p-3 shadow-sm transition hover:-translate-y-1 hover:shadow-md"><img class="h-36 w-full rounded-md object-cover" src="https://placehold.co/400x300/e9d5ff/5b21b6?text=Calculator" alt="Calculator"><h3 class="mt-2 font-semibold">Calculator</h3><p class="text-sm">Rs. 299 <span class="ml-2 text-slate-400 line-through">399</span></p><button class="mt-3 w-full rounded bg-violet-700 py-2 text-sm font-medium text-white hover:bg-violet-600">Add to Cart</button></div>
+    <div class="rounded-lg bg-white p-3 shadow-sm transition hover:-translate-y-1 hover:shadow-md"><img class="h-36 w-full rounded-md object-cover" src="https://placehold.co/400x300/e9d5ff/5b21b6?text=Study+Planner" alt="Study planner"><h3 class="mt-2 font-semibold">Study Planner</h3><p class="text-sm">Rs. 149 <span class="ml-2 text-slate-400 line-through">249</span></p><button class="mt-3 w-full rounded bg-violet-700 py-2 text-sm font-medium text-white hover:bg-violet-600">Add to Cart</button></div>
+  </section>
+  <footer class="bg-slate-950 py-6 text-center text-violet-200"><p class="text-sm">&copy; 2026 CampusKart</p><div class="mt-2 flex justify-center gap-6 text-sm"><a href="#" class="hover:text-amber-300">About</a><a href="#" class="hover:text-amber-300">Contact</a></div></footer>
+</body>
+</html>
